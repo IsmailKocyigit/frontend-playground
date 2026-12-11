@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flexbox</title>
+  <style>
+    :root {
+      --green: #2ecc71;
+      --blue: #3498db;
+      --yellow: #f1c40f;
+      --red: #e74c3c;
+      --dark-blue: #34495e;
+      --midnight-blue: #2c3e50;
+      --light-white: #ecf0f1;
+      --silver: #bdc3c7;
+    }
+    
+    body {
+      background-color: var(--silver);
+    }
+
+    .flex-container {
+      width: 800px;
+      margin: auto;
+      background-color: var(--light-white);
+      display: flex;
+    }
+  </style>
+</head>
+<body>
+  <div class="flex-container">
+    <div class="item">Lorem.</div>
+    <div class="item">Officiis!</div>
+    <div class="item">Porro?</div>
+    <div class="item">Labore!</div>
+  </div>
+</body>
+</html>
