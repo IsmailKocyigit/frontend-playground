@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <style>
+    :root {
+    --green: #2ecc71;
+    --blue: #3498db;
+    --yellow: #f1c40f;
+    --red: #e74c3c;
+    --dark-blue: #34495e;
+    --midnight-blue: #2c3e50;
+    --light-white: #ecf0f1;
+    --silver: #bdc3c7;
+    }
+
+    body {
+      background-color: var(--silver);
+      padding: 0;
+      margin: 0;
+    }
+
+    main {
+      background-color: var(--light-white);
+      width: 800px;
+      display: flex;
+      margin: 0 auto;
+      padding: 20px;
+      border-radius: 20px;
+    }
+
+    aside {
+      order: 1;
+    }
+
+    @media (max-width: 575px) {
+      main {
+        flex-direction: column;
+        width: calc(100% - 80px);
+      }
+      aside {
+        order: 1;
+      }
+    }
+  </style>
+
+  <title>Flex Order</title>
+</head>
+
+
+
+<body>
+  <main class="container">
+    <aside>
+      <h2>Menu</h2>
+      <ul>
+        <li><a href="">Lorem.</a></li>
+        <li><a href="">Maxime.</a></li>
+        <li><a href="">Iure?</a></li>
+        <li><a href="">In!</a></li>
+        <li><a href="">Incidunt.</a></li>
+      </ul>
+    </aside>
+    <section>
+      <article>
+        <h2>Lorem, ipsum.</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur, neque!</p>
+        <p>Voluptatum quibusdam distinctio asperiores expedita architecto, mollitia culpa ea amet.</p>
+        <p>Optio alias cumque, eligendi magni perferendis at molestias. Id, sapiente.</p>
+      </article>
+      <article>
+        <h2>Ex, rem.</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Placeat, eum.</p>
+        <p>Nemo a exercitationem aperiam quibusdam est ut similique dolor blanditiis?</p>
+        <p>Impedit ab repudiandae quibusdam iste non! Consequuntur ab quo natus!</p>
+      </article>
+      <article>
+        <h2>Quae, eaque.</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ut, totam?</p>
+        <p>Quod provident et voluptatibus ad sequi dicta omnis perferendis molestias.</p>
+        <p>Officiis dicta quidem id, enim consequuntur perferendis repudiandae iure cumque.</p>
+      </article>
+      <article>
+        <h2>Repellat, corrupti!</h2>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Animi, blanditiis.</p>
+        <p>Possimus alias sunt illo odit optio. Sit est veritatis voluptate.</p>
+        <p>Assumenda aperiam eos distinctio, iure id ullam. Perspiciatis, at ut.</p>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
