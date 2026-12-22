@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      background-color: #e0e0e0;
+      margin: 0;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      border-radius: 8px;
+      padding: 10px;
+      box-sizing: border-box;
+      background-color: #fff;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    
+    .card {
+      box-sizing: border-box;
+      padding: 10px 5px;
+      border-radius: 4px;
+      border: 1px solid #e0e0e0;
+      /* margin-bottom: 10px; */
+      flex-grow: 1;
+      flex-basis: 150px;
+    }
+
+    .big-card {
+      flex-grow: 4;
+      flex-basis: 450px;
+    }
+
+    .card > img {
+      box-sizing: border-box;
+      width: 100%;
+      background-color: #fff;
+      padding: 4px;
+      border-radius: 4px;
+      border: 1px solid #e0e0e0;
+    }
+  </style>
+
+  <title>Document</title>
+</head>
+<body>
+  <div class="container">
+    <div class="card big-card">
+      <img src="https://picsum.photos/id/231/500/300" alt="">
+      <h2>Lorem, ipsum dolor.</h2>
+      <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Neque, repellat?</p>
+      <p>Blanditiis ex corporis delectus, alias enim dolorum accusantium ipsa ipsam?</p>
+    </div>
+    <div class="card">
+      <img src="https://picsum.photos/id/232/500/300" alt="">
+      <h2>Suscipit, tempora impedit?</h2>
+      <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Facilis, sed?</p>
+      <p>Alias, molestias voluptatibus dolorem suscipit eveniet quae consectetur tempora distinctio?</p>
+    </div>
+    <div class="card">
+      <img src="https://picsum.photos/id/233/500/300" alt="">
+      <h2>Esse, ipsa earum.</h2>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Debitis, nostrum?</p>
+      <p>Consectetur ipsum expedita corporis nam, odit temporibus velit quis error?</p>
+    </div>
+    <div class="card">
+      <img src="https://picsum.photos/id/234/500/300" alt="">
+      <h2>Nisi, blanditiis ipsam.</h2>
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptatum, explicabo.</p>
+      <p>Tempore, quidem quisquam. Soluta illum explicabo, minima quia possimus quae!</p>
+    </div>
+  </div>
+</body>
+</html>
