@@ -83,7 +83,7 @@ nav > ul > li > a:hover {
 
 .info {
   display: flex;
-  /* gap: 30px; */
+  gap: 30px;
 }
 
 .info  h1 {
@@ -147,8 +147,8 @@ footer.container {
 
 footer.container > .item {
   display: flex;
-  flex-direction: row;
-  padding: 20px;
+  /* flex-direction: row; */
+  /* padding: 20px; */
   /* background-color: red; */
   flex: 1;
   /* flex-wrap: wrap; */
@@ -181,5 +181,25 @@ footer.container > .item p {
 /* footer end  */
 
 
+/* Mobile START*/
 
+@media (max-width: 375px) {
+  .info {
+    flex-direction: column;
+    gap: 0;
+  }
 
+  .container {
+    flex-direction: column;
+    width: 90%;
+  }
+  .item {
+    margin-bottom: 20px;
+  }
+
+  .mobile-hidden {
+    display: none;
+  }
+}
+
+/* Mobile END */
