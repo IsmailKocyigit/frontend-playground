@@ -1,0 +1,10 @@
+.container {
+  background-color: $bg-color;
+  color: $text-color;
+  padding: $padding-10;
+}
+
+.info {
+  $bg-color: red;
+  background-color: $bg-color;
+}
